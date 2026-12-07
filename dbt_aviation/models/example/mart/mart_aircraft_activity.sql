@@ -1,0 +1,37 @@
+{{
+    config(
+        schema='MART'
+    )
+}}
+
+
+WITH staging As (
+    SELECT
+        ICA024,
+        CALLSIGN,
+        COUNTRY,
+        LONGITUDE,
+        LATITUDE,
+        BARO_ALTITUDE,
+        VELOCITY,
+        TRUE_TRACK,
+        POSITION_TIMESTAMP
+    FROM {{ref('stg_opensky_states')}}
+)
+
+SELECT
+   ICA024 AS AIRCRAFT_ID,
+   TRIM(CALLSIGN) AS CALLSIGN,
+   COUNTRY,
+   LATITUDE,
+   LONGITUDE,
+   BARO_ALTITUDE AS ALTITUDE,
+   VELOCITY AS SPEED,
+   TRUE_TRACK AS HEADING,
+   POSITION_TIMESTAMP,
+   CASE
+   WHEN BARO_ALTITUDE IS NULL OR BARO_ALTITUDE <=0 THEN NULL
+   ELSE BARO_ALTITUDE *3.28084
+END AS altitude_ft
+
+FROM staging

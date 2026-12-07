@@ -1,0 +1,175 @@
+[0m19:45:36.589061 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001ACF94FD6A0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001ACF704CCD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001ACFBEC79D0>]}
+
+
+============================== 19:45:36.595207 | 0c2cce24-ad43-4f0e-9190-f67b24e752e8 ==============================
+[0m19:45:36.595207 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m19:45:36.596149 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'version_check': 'True', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\VIP Mobiles\\.dbt', 'use_colors': 'True', 'hints_enabled': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'invocation_command': 'dbt init dbt_aviation', 'log_path': 'logs'}
+[0m19:45:36.596919 [debug] [MainThread]: Tracking: tracking
+[0m19:45:36.644845 [info ] [MainThread]: Creating dbt configuration folder at C:\Users\VIP Mobiles\.dbt
+[0m19:45:36.648208 [debug] [MainThread]: Starter project path: C:\Users\VIP Mobiles\Documents\Aviation_Project\venv\Lib\site-packages\dbt\include\starter_project
+[0m19:45:36.687022 [info ] [MainThread]: Setting up your profile.
+[0m19:46:16.122271 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m19:46:16.123072 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m19:46:16.123679 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m19:50:22.735629 [info ] [MainThread]: Profile dbt_aviation written to C:\Users\VIP Mobiles\.dbt\profiles.yml using target's profile_template.yml and your supplied values.
+[0m19:50:22.742672 [info ] [MainThread]: Running dbt debug to validate the project...
+[0m19:50:22.743836 [info ] [MainThread]: dbt version: 1.13.0-b1
+[0m19:50:22.744497 [info ] [MainThread]: python version: 3.14.6
+[0m19:50:22.745366 [info ] [MainThread]: python path: C:\Users\VIP Mobiles\Documents\Aviation_Project\venv\Scripts\python.exe
+[0m19:50:22.746182 [info ] [MainThread]: os info: Windows-11-10.0.26300-SP0
+[0m19:50:22.825304 [info ] [MainThread]: Using profiles dir at C:\Users\VIP Mobiles\.dbt
+[0m19:50:22.826095 [info ] [MainThread]: Using profiles.yml file at C:\Users\VIP Mobiles\.dbt\profiles.yml
+[0m19:50:22.827034 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\VIP Mobiles\Documents\Aviation_Project\dbt_aviation\dbt_project.yml
+[0m19:50:22.829410 [info ] [MainThread]: adapter type: snowflake
+[0m19:50:22.829973 [info ] [MainThread]: adapter version: 1.12.5
+[0m19:50:22.945873 [info ] [MainThread]: Configuration:
+[0m19:50:22.946701 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m19:50:22.947341 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m19:50:22.947802 [info ] [MainThread]: Required dependencies:
+[0m19:50:22.948485 [debug] [MainThread]: Executing "git --help"
+[0m19:50:22.996530 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--config-env=<name>=<envvar>] <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m19:50:22.997190 [debug] [MainThread]: STDERR: "b''"
+[0m19:50:22.997729 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m19:50:22.998244 [info ] [MainThread]: Connection:
+[0m19:50:22.998708 [info ] [MainThread]:   account: AYDHDVI-SP65837
+[0m19:50:22.999099 [info ] [MainThread]:   user: AKASHVARUN
+[0m19:50:22.999496 [info ] [MainThread]:   database: AVIATION_DB
+[0m19:50:22.999896 [info ] [MainThread]:   warehouse: AVIATION_WH
+[0m19:50:23.000477 [info ] [MainThread]:   role: ACCOUNTADMIN
+[0m19:50:23.000975 [info ] [MainThread]:   schema: STAGING
+[0m19:50:23.001388 [info ] [MainThread]:   authenticator: None
+[0m19:50:23.001890 [info ] [MainThread]:   oauth_client_id: None
+[0m19:50:23.002337 [info ] [MainThread]:   query_tag: None
+[0m19:50:23.002869 [info ] [MainThread]:   client_session_keep_alive: False
+[0m19:50:23.003623 [info ] [MainThread]:   host: None
+[0m19:50:23.004627 [info ] [MainThread]:   port: None
+[0m19:50:23.005120 [info ] [MainThread]:   proxy_host: None
+[0m19:50:23.005650 [info ] [MainThread]:   proxy_port: None
+[0m19:50:23.006129 [info ] [MainThread]:   protocol: None
+[0m19:50:23.006644 [info ] [MainThread]:   connect_retries: 1
+[0m19:50:23.007084 [info ] [MainThread]:   connect_timeout: None
+[0m19:50:23.007737 [info ] [MainThread]:   retry_on_database_errors: False
+[0m19:50:23.008193 [info ] [MainThread]:   retry_all: False
+[0m19:50:23.008562 [info ] [MainThread]:   insecure_mode: False
+[0m19:50:23.008988 [info ] [MainThread]:   reuse_connections: True
+[0m19:50:23.009553 [info ] [MainThread]:   s3_stage_vpce_dns_name: None
+[0m19:50:23.010361 [info ] [MainThread]:   workload_identity_provider: None
+[0m19:50:23.011243 [info ] [MainThread]:   workload_identity_entra_resource: None
+[0m19:50:23.011898 [info ] [MainThread]:   platform_detection_timeout_seconds: 0.0
+[0m19:50:23.012614 [info ] [MainThread]: Registered adapter: snowflake=1.12.5
+[0m19:50:23.335032 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m19:50:23.341866 [debug] [MainThread]: Using snowflake connection "debug"
+[0m19:50:23.342486 [debug] [MainThread]: On debug: select 1 as id
+[0m19:50:23.342775 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m19:50:24.414898 [error] [MainThread]: Snowflake login failed message=Incorrect username or password was specified. [048fe13a-5cb8-4564-92c1-ed47a2583cc8]
+[0m19:50:24.417976 [debug] [MainThread]: Snowflake adapter: Error running SQL: select 1 as id
+[0m19:50:24.418651 [debug] [MainThread]: Snowflake adapter: Rolling back transaction.
+[0m19:50:24.454804 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m19:50:24.455743 [info ] [MainThread]: [31m1 check failed:[0m
+[0m19:50:24.456572 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  390100 (28000): Failed to login: Login error: Incorrect username or password was specified. [048fe13a-5cb8-4564-92c1-ed47a2583cc8], code: 390100
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m19:50:24.457466 [info ] [MainThread]: Your new dbt project "dbt_aviation" was created!
+Initialized new project in C:\Users\VIP Mobiles\Documents\Aviation_Project\dbt_aviation\dbt_aviation
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m19:50:24.458428 [info ] [MainThread]: [31mYour profile may need adjustments. You can find the logs of `dbt debug` above[0m
+[0m19:50:24.460671 [debug] [MainThread]: Command `dbt init` succeeded at 19:50:24.460432 after 288.16 seconds
+[0m19:50:24.461139 [debug] [MainThread]: Connection 'debug' was left open.
+[0m19:50:24.461445 [debug] [MainThread]: On debug: No close available on handle
+[0m19:50:24.461827 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001ACFBCD7230>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001ACFD014050>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001ACFCD48270>]}
+[0m19:50:24.462289 [debug] [MainThread]: Flushing usage events
+[0m19:50:25.665099 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m19:54:11.652297 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023B435696A0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023B410BCCD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023B45F379D0>]}
+
+
+============================== 19:54:11.658106 | 79ad13d9-4c01-4f65-b59b-0a99737f174a ==============================
+[0m19:54:11.658106 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m19:54:11.659024 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'version_check': 'True', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\VIP Mobiles\\.dbt', 'use_colors': 'True', 'hints_enabled': 'True', 'invocation_command': 'dbt debug', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'logs'}
+[0m19:54:11.659434 [debug] [MainThread]: Tracking: tracking
+[0m19:54:11.701034 [info ] [MainThread]: dbt version: 1.13.0-b1
+[0m19:54:11.701724 [info ] [MainThread]: python version: 3.14.6
+[0m19:54:11.702369 [info ] [MainThread]: python path: C:\Users\VIP Mobiles\Documents\Aviation_Project\venv\Scripts\python.exe
+[0m19:54:11.703022 [info ] [MainThread]: os info: Windows-11-10.0.26300-SP0
+[0m19:54:12.013097 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m19:54:12.013705 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m19:54:12.014309 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m19:54:12.178573 [info ] [MainThread]: Using profiles dir at C:\Users\VIP Mobiles\.dbt
+[0m19:54:12.179602 [info ] [MainThread]: Using profiles.yml file at C:\Users\VIP Mobiles\.dbt\profiles.yml
+[0m19:54:12.180291 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\VIP Mobiles\Documents\Aviation_Project\dbt_project.yml
+[0m19:54:12.182774 [info ] [MainThread]: adapter type: snowflake
+[0m19:54:12.183293 [info ] [MainThread]: adapter version: 1.12.5
+[0m19:54:12.183990 [info ] [MainThread]: Configuration:
+[0m19:54:12.184431 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m19:54:12.184990 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m19:54:12.185826 [info ] [MainThread]: Required dependencies:
+[0m19:54:12.186629 [debug] [MainThread]: Executing "git --help"
+[0m19:54:12.229537 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--config-env=<name>=<envvar>] <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m19:54:12.230099 [debug] [MainThread]: STDERR: "b''"
+[0m19:54:12.230531 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m19:54:12.230974 [info ] [MainThread]: Connection:
+[0m19:54:12.231858 [info ] [MainThread]:   account: AYDHDVI-SP65837
+[0m19:54:12.232697 [info ] [MainThread]:   user: AKASHVARUN
+[0m19:54:12.233390 [info ] [MainThread]:   database: AVIATION_DB
+[0m19:54:12.234167 [info ] [MainThread]:   warehouse: AVIATION_WH
+[0m19:54:12.234876 [info ] [MainThread]:   role: ACCOUNTADMIN
+[0m19:54:12.235486 [info ] [MainThread]:   schema: STAGING
+[0m19:54:12.236333 [info ] [MainThread]:   authenticator: None
+[0m19:54:12.237089 [info ] [MainThread]:   oauth_client_id: None
+[0m19:54:12.237701 [info ] [MainThread]:   query_tag: None
+[0m19:54:12.238338 [info ] [MainThread]:   client_session_keep_alive: False
+[0m19:54:12.238702 [info ] [MainThread]:   host: None
+[0m19:54:12.239035 [info ] [MainThread]:   port: None
+[0m19:54:12.239555 [info ] [MainThread]:   proxy_host: None
+[0m19:54:12.240073 [info ] [MainThread]:   proxy_port: None
+[0m19:54:12.240828 [info ] [MainThread]:   protocol: None
+[0m19:54:12.241623 [info ] [MainThread]:   connect_retries: 1
+[0m19:54:12.242493 [info ] [MainThread]:   connect_timeout: None
+[0m19:54:12.243176 [info ] [MainThread]:   retry_on_database_errors: False
+[0m19:54:12.243773 [info ] [MainThread]:   retry_all: False
+[0m19:54:12.244248 [info ] [MainThread]:   insecure_mode: False
+[0m19:54:12.244709 [info ] [MainThread]:   reuse_connections: True
+[0m19:54:12.245106 [info ] [MainThread]:   s3_stage_vpce_dns_name: None
+[0m19:54:12.245577 [info ] [MainThread]:   workload_identity_provider: None
+[0m19:54:12.246043 [info ] [MainThread]:   workload_identity_entra_resource: None
+[0m19:54:12.246484 [info ] [MainThread]:   platform_detection_timeout_seconds: 0.0
+[0m19:54:12.247719 [info ] [MainThread]: Registered adapter: snowflake=1.12.5
+[0m19:54:12.556964 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m19:54:12.560973 [debug] [MainThread]: Using snowflake connection "debug"
+[0m19:54:12.561366 [debug] [MainThread]: On debug: select 1 as id
+[0m19:54:12.561643 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m19:54:13.762193 [debug] [MainThread]: SQL status: SUCCESS 1 in 1.200 seconds
+[0m19:54:13.763715 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m19:54:13.764769 [info ] [MainThread]: [31m1 check failed:[0m
+[0m19:54:13.765537 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\VIP Mobiles\Documents\Aviation_Project\dbt_project.yml> not found
+
+[0m19:54:13.766947 [debug] [MainThread]: Command `dbt debug` failed at 19:54:13.766804 after 2.35 seconds
+[0m19:54:13.767352 [debug] [MainThread]: Connection 'debug' was left open.
+[0m19:54:13.767686 [debug] [MainThread]: On debug: Close
+[0m19:54:14.058690 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023B46AF5E00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023B46E9D010>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023B46ACBDF0>]}
+[0m19:54:14.059284 [debug] [MainThread]: Flushing usage events
+[0m19:54:16.726355 [debug] [MainThread]: An error was encountered while trying to flush usage events
